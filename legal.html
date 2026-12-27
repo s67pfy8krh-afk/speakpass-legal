@@ -363,7 +363,7 @@
 </section>
 <section id="privacy">
   <h2>Privacy Policy</h2>
-  <p class="updated">Last updated: December 2, 2026</p>
+  <p class="updated">Last updated: December 27, 2026</p>
   <p class="preamble">HALOWS, Y.K. (&quot;we&quot;) complies with applicable privacy laws and explains how &quot;SpeakPass&quot; (the &quot;Service&quot;) handles information and what rights you have.<br />Japanese is the authoritative language of this Policy; this English version is provided for convenience.<br />If region-specific disclosures become required, we will update this Policy as needed.</p>
 <section class="doc-section">
 <h3>1. Our approach</h3>
@@ -391,9 +391,10 @@
 <p>1. We may collect information in the following ways. If you do not provide required information, some features may be unavailable.</p>
 <ul class="bullets">
 <li><span class="mark">•</span> From you: account identifiers (anonymous ID; Apple / Google / email-linked IDs; email address; minimal profile as needed), support messages, attachments, reply email when you contact us, and optional learning settings</li>
-<li><span class="mark">•</span> Automatically: device ID, OS/app version and similar technical data, aggregated usage events (not full transcripts), and security/abuse-prevention logs (may include hashed IP)</li>
+<li><span class="mark">•</span> Automatically: device ID, OS/app version and similar technical data, aggregated usage events (not full transcripts), and security/abuse-prevention logs (may include hashed IP). Usage events may also record the app version, whether a free practice started, and whether a purchase was a store test purchase. After you consent, when a serious app error happens, we send the error type, where it happened if that place is available, the app version, the OS version, the device type, and the platform to our server, whether or not crash reporting is enabled. If sign-in storage is unavailable, we also send whether the failed action was a read or a write. When our server accepts the report, it adds the user ID, including a guest ID. When crash reporting is enabled, after you consent we also send the same kind of diagnostic information to Sentry. After you agree on the consent screen, the app asks Expo whether an update is available. The data sent is an update identifier stored on the device, the platform, and the runtime version. If the previous launch had a fatal error, that record may also be sent. After you agree on the consent screen, the app may contact a Google connectivity-check address to see whether the internet is reachable. The app does not attach a user ID or a device identifier to that check. When you allow reminders, a notification token used to deliver them. A record that you agreed to the Terms and Privacy Policy when you started using the Service</li>
 <li><span class="mark">•</span> From third parties: sign-in tokens/identifiers from Apple / Google (we do not receive your password for those services), and subscription/purchase status via RevenueCat and the stores</li>
-<li><span class="mark">•</span> Generated through use: temporary audio, transcripts, scores, weakness analysis, practice history, and learning stats</li>
+<li><span class="mark">•</span> Apple Ads attribution: after you consent, the iOS app may ask Apple for an Apple Ads (AdServices) attribution token and send that token to RevenueCat so we can learn whether an install came from an Apple Ads campaign. We do not use this token to track you across apps or websites.</li>
+<li><span class="mark">•</span> Generated through use: temporary audio, transcripts, scores, weakness analysis, practice history, learning stats, and review cards</li>
 </ul>
 
 </section>
@@ -406,6 +407,7 @@
 <li><span class="mark">•</span> Account linking, backup/restore, and maintaining auth state</li>
 <li><span class="mark">•</span> Support, important notices, and Terms/Policy updates</li>
 <li><span class="mark">•</span> Incident response, security monitoring, and service improvement (including anonymized analytics)</li>
+<li><span class="mark">•</span> Learning whether an install came from an Apple Ads campaign (Apple Ads attribution)</li>
 <li><span class="mark">•</span> Legal and contractual obligations, and dispute prevention/resolution</li>
 </ul>
 
@@ -438,10 +440,12 @@
 <li><span class="mark">(a)</span> Supabase, Inc. (processing region: Singapore / ap-southeast-1; company based in the United States) — auth, database, edge functions, storage</li>
 <li><span class="mark">(b)</span> OpenAI, L.L.C. (United States) — speech-to-text</li>
 <li><span class="mark">(c)</span> Anthropic, PBC (United States) — AI scoring and feedback</li>
-<li><span class="mark">(d)</span> RevenueCat, Inc. (United States) — subscription status</li>
+<li><span class="mark">(d)</span> RevenueCat, Inc. (United States) — subscription status and Apple Ads attribution</li>
 <li><span class="mark">(e)</span> Apple Inc. (United States) — sign-in and App Store billing</li>
-<li><span class="mark">(f)</span> Google LLC (United States) — sign-in and Google Play billing</li>
+<li><span class="mark">(f)</span> Google LLC (United States) — sign-in and Google Play billing, and a connectivity check of whether the internet is reachable, done only after you agree on the consent screen. The app does not attach a user ID or a device identifier to that check</li>
 <li><span class="mark">(g)</span> Functional Software, Inc. d/b/a Sentry (United States) — crash reporting (when we enable monitoring)</li>
+<li><span class="mark">(h)</span> 650 Industries, Inc. d/b/a Expo (United States) — delivery of reminder notifications, and the app update check after you agree on the consent screen. The update check sends an update identifier stored on the device, the platform, and the runtime version. If the previous launch had a fatal error, that record may also be sent</li>
+<li><span class="mark">(i)</span> Plus Five Five, Inc. (United States; service name Resend) — delivery of support receipt email, welcome email, and operator alert email. The data sent is the recipient address, subject, and body. A support alert may also include part of the inquiry text, a contact email, and the user ID. After you consent, an operator alert email may also include the information in a serious app error report and the user ID, including a guest ID</li>
 </ul>
 
 </section>
@@ -456,11 +460,11 @@
 <h3>10. Retention, deletion &amp; account deletion</h3>
 <p>1. We retain personal data as long as needed for the purposes above, or longer where required by law, disputes, or security.</p>
 <p>2. Practice data is kept as needed to operate the Service. Older transcripts may be masked or deleted under our retention policy.</p>
-<p>3. In-app account deletion removes our cloud learning data and clears local app data. Records we must keep by law, consent audit records (below), and data remaining on our backup media, are excepted. Backup copies are not used for ordinary operations and are overwritten or erased under our backup cycle.</p>
+<p>3. In-app account deletion removes our cloud learning data and clears local app data. Records we must keep by law, consent audit records (below), serious app error records (below), and data remaining on our backup media, are excepted. Backup copies are not used for ordinary operations and are overwritten or erased under our backup cycle.</p>
 <p>4. Account deletion or uninstalling the app does not cancel an App Store / Google Play subscription — cancel in the store’s subscription settings.</p>
-<p>5. Support records, security logs, and billing-related transaction records may be kept separately as needed for disputes and legal compliance.</p>
+<p>5. Support records, security logs, and billing-related transaction records may be kept separately as needed for disputes and legal compliance. When an account is deleted, we delete our support records and the email-delivery records on our servers, and we remove the deleted user’s email address and inquiry text from alert records and from serious app error records. We do not delete the serious app error records when an account is deleted. The user ID, including a guest ID, and the diagnostic details remain. Copies that remain with Resend are not deleted by this account deletion. Resend’s published privacy policy says it keeps personal data as long as needed, and it does not state a number of days.</p>
 <p>6. Records of your agreement to the Terms and Privacy Policy at first use are kept on our servers for up to three years after account deletion for disputes and legal compliance, then deleted. Consent records are append-only and cannot be altered by users.</p>
-<p>7. After you tap Agree and start, we may create an authentication identifier (including an anonymous account) to operate the Service. We do not send personal data to our servers or external services before that consent.</p>
+<p>7. After you tap Agree and start, we may create an authentication identifier (including an anonymous account) to operate the Service. We do not send personal data to our servers or external services before you first agree.</p>
 
 
 </section>
@@ -794,7 +798,7 @@
 </section>
 <section id="privacy">
   <h2>プライバシーポリシー</h2>
-  <p class="updated">最終更新: 2026年12月2日</p>
+  <p class="updated">最終更新: 2026年12月27日</p>
   <p class="preamble">有限会社ハローズ（以下「当社」）は、個人情報の保護に関する法律その他関連法令を遵守し、本サービス「SpeakPass」（以下「本サービス」）における個人情報等の適切な取扱いに努めます。<br />本ポリシーは、当社がどのような情報を扱い、どのように利用・委託し、ユーザーの権利がどこまで及ぶかを明らかにするものです。<br />地域・国により追加の開示が法令上求められる場合は、必要に応じて本ポリシーを追記・改定します。</p>
 <section class="doc-section">
 <h3>1. 方針</h3>
@@ -822,9 +826,10 @@
 <p>1　当社は、次の区分で情報を取得することがあります。必須項目を提供いただけない場合、一部機能を利用できないことがあります。</p>
 <ul class="bullets">
 <li><span class="mark">•</span> 【ご本人から】アカウント情報（匿名 ID、Apple / Google / メール連携時の識別子、メールアドレス、表示に必要な最小限のプロフィール情報）、お問い合わせ内容・添付・返信先メール（送信いただいた場合）、任意で入力する学習設定等</li>
-<li><span class="mark">•</span> 【自動取得】端末 ID、OS・アプリバージョン等の技術情報、利用状況の集計イベント（文字起こし全文は含みません）、セキュリティ・不正防止のための技術ログ（IP のハッシュ化等を含む場合あり）</li>
+<li><span class="mark">•</span> 【自動取得】端末 ID、OS・アプリバージョン等の技術情報、利用状況の集計イベント（文字起こし全文は含みません）、セキュリティ・不正防止のための技術ログ（IP のハッシュ化等を含む場合あり）。利用イベントには、アプリの版、無料練習を始めたか、購入がストアの試験用の購入かを残すことがあります。同意のあと、アプリの重大なエラーが起きたときは、クラッシュ解析を有効にしているかどうかにかかわらず、エラーの種類、発生箇所があるときはその発生箇所、アプリの版、OS の版、端末の種類、プラットフォームを当社のサーバーへ送ります。ログインの保存先が使えないときは、読み込みか書き込みかも送ります。サーバーがこの報告を受け付けたときは、ゲストを含む利用者 ID を付けます。クラッシュ解析を有効にしている場合は、同意のあと、同じ種類の診断情報を Sentry にも送ります。同意画面で同意したあと、アプリは Expo に更新の有無を問い合わせます。送る内容は、端末に保存した更新用の識別子、プラットフォーム、実行時の版です。前回の起動で致命的なエラーがあったときは、その記録も送ることがあります。同意画面で同意したあと、インターネットにつながっているかを確かめるため、Google の接続確認用のアドレスへ問い合わせることがあります。この確認に、アプリは利用者 ID や端末の識別子を付けません。リマインダーを許可した場合は、通知を届けるための通知トークン。利用開始時の規約・プライバシーポリシーへの同意記録</li>
 <li><span class="mark">•</span> 【第三者経由】Apple / Google のサインイン成功に伴うトークン・識別子（各社のログイン資格情報そのものは受け取りません）、RevenueCat およびストア経由の購読・購入状態</li>
-<li><span class="mark">•</span> 【サービス利用に伴い生成】録音音声（一時）、文字起こしテキスト、採点結果、弱点分析、練習履歴、学習統計</li>
+<li><span class="mark">•</span> 【Apple Ads の帰属】同意のあと、iOS アプリは Apple Ads（AdServices）の帰属トークンを Apple から取得し、RevenueCat へ送ることがあります。インストールが Apple Ads のキャンペーン経由かを知るためです。このトークンを、アプリやウェブサイトをまたいだトラッキングには使いません。</li>
+<li><span class="mark">•</span> 【サービス利用に伴い生成】録音音声（一時）、文字起こしテキスト、採点結果、弱点分析、練習履歴、学習統計、復習カード</li>
 </ul>
 
 </section>
@@ -837,6 +842,7 @@
 <li><span class="mark">•</span> アカウント連携、データのバックアップ・復元、認証状態の維持</li>
 <li><span class="mark">•</span> お問い合わせ対応、重要なお知らせ、規約・ポリシー改定の通知</li>
 <li><span class="mark">•</span> 障害対応、セキュリティ監視、サービス品質の改善（匿名化・集計化した分析を含む）</li>
+<li><span class="mark">•</span> Apple Ads のキャンペーン経由でインストールされたかの把握（Apple Ads の帰属）</li>
 <li><span class="mark">•</span> 法令・契約上の義務の履行、紛争の予防・解決</li>
 </ul>
 
@@ -869,10 +875,12 @@
 <li><span class="mark">(1)</span> Supabase, Inc.（処理拠点: シンガポール／ap-southeast-1。運営会社は米国）— 認証、データベース、クラウド Functions、ストレージ</li>
 <li><span class="mark">(2)</span> OpenAI, L.L.C.（米国）— 音声認識（文字起こし）</li>
 <li><span class="mark">(3)</span> Anthropic, PBC（米国）— AI 採点・フィードバック生成</li>
-<li><span class="mark">(4)</span> RevenueCat, Inc.（米国）— サブスクリプション状態の管理</li>
+<li><span class="mark">(4)</span> RevenueCat, Inc.（米国）— サブスクリプション状態の管理、Apple Ads の帰属</li>
 <li><span class="mark">(5)</span> Apple Inc.（米国）— サインイン、App Store 課金</li>
-<li><span class="mark">(6)</span> Google LLC（米国）— サインイン、Google Play 課金</li>
+<li><span class="mark">(6)</span> Google LLC（米国）— サインイン、Google Play 課金。同意画面で同意したあと行う、インターネットにつながっているかを確かめる接続確認。この確認に、アプリは利用者 ID や端末の識別子を付けません</li>
 <li><span class="mark">(7)</span> Functional Software, Inc. d/b/a Sentry（米国）— クラッシュ解析（当社が監視機能を有効にしている場合）</li>
+<li><span class="mark">(8)</span> 650 Industries, Inc. d/b/a Expo（米国）— リマインダー通知の配信、および同意画面で同意したあと行うアプリの更新確認。更新確認で送る内容は、端末に保存した更新用の識別子、プラットフォーム、実行時の版です。前回の起動で致命的なエラーがあったときは、その記録も送ることがあります</li>
+<li><span class="mark">(9)</span> Plus Five Five, Inc.（米国、サービス名 Resend）— サポート受付の確認メール、登録後の案内メール、運用者への通知メールの送信。送る内容は、宛先メールアドレス、件名、本文です。サポート通知には、お問い合わせの件名と本文の一部、連絡先メール、利用者 ID が含まれることがあります。同意のあと、運用者への通知メールには、アプリの重大なエラーの報告に含まれる内容と、ゲストを含む利用者 ID が含まれることがあります</li>
 </ul>
 
 </section>
@@ -887,11 +895,11 @@
 <h3>10. 保存・削除・アカウント削除</h3>
 <p>1　個人データは、利用目的の達成に必要な期間保存します。法令上の保存義務、紛争対応、セキュリティ上の必要がある場合は、その目的に必要な期間に限り保持することがあります。</p>
 <p>2　練習履歴・文字起こし等は、サービス提供に必要な期間保存します。古い文字起こしは、運用上の保持ポリシーに従いマスキングまたは削除する場合があります。</p>
-<p>3　アプリ内のアカウント削除により、当社が管理するクラウド上の学習関連データを削除し、端末ローカルの本アプリデータも消去します。ただし、法令上の保存義務がある記録、同意の監査記録（後述）、および当社のバックアップ媒体に残るデータはこの限りではありません。バックアップ上のデータは、通常の業務処理では利用せず、運用上のバックアップサイクルに従い上書き・消去されます。</p>
+<p>3　アプリ内のアカウント削除により、当社が管理するクラウド上の学習関連データを削除し、端末ローカルの本アプリデータも消去します。ただし、法令上の保存義務がある記録、同意の監査記録（後述）、アプリの重大なエラーの記録（後述）、および当社のバックアップ媒体に残るデータはこの限りではありません。バックアップ上のデータは、通常の業務処理では利用せず、運用上のバックアップサイクルに従い上書き・消去されます。</p>
 <p>4　アカウント削除・アプリ削除は、App Store / Google Play のサブスクリプション解約ではありません。課金停止は各ストアの購読管理から行ってください。</p>
-<p>5　サポート記録、セキュリティログ、課金関連の取引記録は、紛争対応・法令遵守のため、学習データとは別に必要な期間保持することがあります。</p>
+<p>5　サポート記録、セキュリティログ、課金関連の取引記録は、紛争対応・法令遵守のため、学習データとは別に必要な期間保持することがあります。アカウント削除のとき、当社が持つサポート記録と、当社サーバー上のメール送信記録は削除します。通知の記録と、アプリの重大なエラーの記録からは、削除した利用者のメールアドレスとお問い合わせ本文を外します。アプリの重大なエラーの記録は、アカウントを削除しても消しません。ゲストを含む利用者 ID と、診断の内容は残ります。Resend 側に残る送信の控えは、このアカウント削除では消えません。Resend の公開されているプライバシーポリシーは、必要な期間保持すると書いており、日数は示していません。</p>
 <p>6　利用開始時の規約・プライバシーポリシーへの同意記録は、紛争対応および法令遵守のため、アカウント削除後も当社サーバーに最大3年間保持し、期間経過後に削除します。同意記録は追記のみとし、ユーザーによる改変はできません。</p>
-<p>7　初回の「同意してはじめる」操作の後に、サービス提供のための認証用識別子（匿名アカウントを含む）を発行します。同意前には、当社サーバーおよび外部サービスへ個人データを送信しません。</p>
+<p>7　初回の「同意してはじめる」操作の後に、サービス提供のための認証用識別子（匿名アカウントを含む）を発行します。初めて同意する前には、当社サーバーおよび外部サービスへ個人データを送信しません。</p>
 
 
 </section>
